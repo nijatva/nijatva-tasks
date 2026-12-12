@@ -57,7 +57,9 @@
       "android.permission.POST_NOTIFICATIONS",
       "android.permission.READ_EXTERNAL_STORAGE",
       "android.permission.VIBRATE",
-      "android.permission.WRITE_EXTERNAL_STORAGE"
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.USE_FULL_SCREEN_INTENT"
     ],
     "vault": [
       "android.permission.POST_NOTIFICATIONS",
