@@ -3,12 +3,14 @@ plugins {
     id("org.jetbrains.kotlin.android")
 
     id("org.jetbrains.kotlin.plugin.compose")
-
+}
     
 android {
     namespace = "in.nijatva.tasks"
     compileSdk = 35
     buildToolsVersion = "35.0.0"
+
+    defaultConfig {
         minSdk = 26
         targetSdk = 35
         versionCode = 1
