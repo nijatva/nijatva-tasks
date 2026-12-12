@@ -1,9 +1,9 @@
-package in.nijatva.tasks
+package `in`.nijatva.tasks
 
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
-import in.nijatva.tasks.data.Tasks
+import `in`.nijatva.tasks.data.Tasks
 
 /** The system drops every pending reminder on a reboot. This puts them back. */
 class BootReceiver : BroadcastReceiver() {
