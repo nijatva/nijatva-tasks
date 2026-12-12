@@ -1,4 +1,4 @@
-package in.nijatva.tasks.ui
+package `in`.nijatva.tasks.ui
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -31,9 +31,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
-import in.nijatva.tasks.R
-import in.nijatva.tasks.data.Task
-import in.nijatva.tasks.data.Tasks
+import `in`.nijatva.tasks.R
+import `in`.nijatva.tasks.data.Task
+import `in`.nijatva.tasks.data.Tasks
 import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Date
