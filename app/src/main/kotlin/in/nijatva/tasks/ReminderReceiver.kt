@@ -1,4 +1,4 @@
-package in.nijatva.tasks
+package `in`.nijatva.tasks
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -7,7 +7,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import androidx.core.app.NotificationCompat
-import in.nijatva.tasks.data.Tasks
+import `in`.nijatva.tasks.data.Tasks
 
 /** One notification when a task falls due. No full-screen takeover: a task is not an alarm. */
 class ReminderReceiver : BroadcastReceiver() {
