@@ -1,6 +1,6 @@
-package in.nijatva.tasks
+package `in`.nijatva.tasks
 
-import in.nijatva.tasks.data.Task
+import `in`.nijatva.tasks.data.Task
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
