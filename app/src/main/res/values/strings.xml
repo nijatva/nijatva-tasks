@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's own words. Design strings (nj_*) live in values/nj_strings.xml and are
+     copied from nijatva-design — never edit them here. -->
+<resources>
+    <string name="app_name">Nijatva Tasks</string>
+    <string name="tagline">Local only. No account, no cloud, no tracking.</string>
+
+    <!-- The privacy banner. It states this app's own permission truth; a banner that lies
+         is worse than no banner (SECURITY-POLICY.md 2.4). -->
+    <string name="privacy_title">Private by design</string>
+    <string name="privacy_note">Everything stays on this device.</string>
+    <string name="privacy_saf_state">Storage: %1$s</string>
+    <string name="privacy_internet_held">Network: %1$s</string>
+    <string name="privacy_saf_off">not requested yet</string>
+    <string name="privacy_saf_on">folder granted by you</string>
+    <string name="privacy_internet_no">no INTERNET permission</string>
+    <string name="privacy_internet_yes">INTERNET held — this app talks to the network</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_upcoming">Upcoming</string>
+    <string name="filter_someday">Someday</string>
+    <string name="filter_done">Done</string>
+    <string name="nothing_here">Nothing here. Add a task with the button below.</string>
+    <string name="new_task">New task</string>
+    <string name="task_title">What needs doing?</string>
+    <string name="when_none">No date</string>
+    <string name="when_today">Today</string>
+    <string name="when_tomorrow">Tomorrow</string>
+    <string name="when_week">In a week</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="reminders">Reminders</string>
+    <string name="reminder_title">Task due</string>
+</resources>
