@@ -1,4 +1,4 @@
-package in.nijatva.tasks.ui
+package `in`.nijatva.tasks.ui
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -6,7 +6,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.colorResource
-import in.nijatva.tasks.R
+import `in`.nijatva.tasks.R
 
 /**
  * Material3 scheme built from the nijatva-design tokens (res/values/colors.xml and
