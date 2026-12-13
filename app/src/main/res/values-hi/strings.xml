@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's own words, in Hindi. Every key in values/strings.xml exists here; a missing key
+     is a lint error and an English word in the middle of a Hindi screen.
+
+     app_name stays untranslated: a brand name is the same in every language. -->
+<resources>
+    <string name="app_name" translatable="false">Nijatva Tasks</string>
+    <string name="tagline">सिर्फ़ इस डिवाइस पर। कोई खाता नहीं, कोई क्लाउड नहीं, कोई ट्रैकिंग नहीं।</string>
+
+    <string name="privacy_title">निजता से बना</string>
+    <string name="privacy_note">सब कुछ इसी डिवाइस पर रहता है।</string>
+    <string name="privacy_saf_state">स्टोरेज: %1$s</string>
+    <string name="privacy_internet_held">नेटवर्क: %1$s</string>
+    <string name="privacy_saf_off">अभी माँगा नहीं गया</string>
+    <string name="privacy_saf_on">फ़ोल्डर आपने दिया</string>
+    <string name="privacy_internet_no">कोई INTERNET अनुमति नहीं</string>
+    <string name="privacy_internet_yes">INTERNET है — यह ऐप नेटवर्क से बात करता है</string>
+
+    <string name="filter_today">आज</string>
+    <string name="filter_upcoming">आगे</string>
+    <string name="filter_someday">कभी भी</string>
+    <string name="filter_done">पूरे हुए</string>
+
+    <string name="nothing_here">यहाँ कुछ नहीं। नीचे के बटन से काम जोड़ें।</string>
+    <string name="new_task">नया काम</string>
+    <string name="task_title">क्या करना है?</string>
+
+    <string name="when_none">कोई तारीख़ नहीं</string>
+    <string name="when_today">आज</string>
+    <string name="when_tomorrow">कल</string>
+    <string name="when_week">एक हफ़्ते में</string>
+
+    <string name="save">सहेजें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएँ</string>
+
+    <string name="reminders">याद दिलाना</string>
+    <string name="reminder_title">काम का समय</string>
+</resources>
