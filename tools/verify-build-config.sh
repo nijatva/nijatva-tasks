@@ -17,7 +17,9 @@ fi
 apk=$(ls app/build/outputs/apk/release/*.apk 2>/dev/null | head -1 || true)
 if [[ -n "$apk" ]]; then
   bt="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}/build-tools/35.0.0"
-  target=$("$bt/aapt2" dump badging "$apk" | grep -o 'targetSdkVersion:[0-9]*' | head -1 | cut -d: -f2)
+  # aapt2 prints targetSdkVersion:'35' — with quotes. The unquoted pattern matched nothing, so
+  # every release build reported "targetSdk unknown" and failed this gate.
+  target=$("$bt/aapt2" dump badging "$apk" | grep -oE "targetSdkVersion:'?[0-9]+" | head -1 | cut -d: -f2 | tr -d "'")
   pkg=$("$bt/aapt2" dump badging "$apk" | grep -o "package: name='[^']*'" | cut -d"'" -f2)
   [[ "${target:-0}" -ge 34 ]] || note "built APK has targetSdk ${target:-unknown}, needs >= 34"
   [[ "$pkg" != *.debug ]] || note "built release APK has a .debug applicationId"
