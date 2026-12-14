@@ -37,7 +37,29 @@ android {
             signingConfig = signingConfigs.getByName("release")
         }
         debug {
-            applicationIdSuffix = ".debug"
+            // A debug build has to be findable by the other Nijatva apps, so it keeps the real
+            // applicationId. The old ".debug" suffix made it a different package entirely: the
+            // hub could not see it, the settings provider could not call it, and every cross-app
+            // intent quietly found nothing.
+            //
+            // It is also signed with the release key when that key is present on this machine,
+            // because signature-level permissions compare certificates, not package names. Two
+            // different keys means the provider refuses the caller â€” which is the second half of
+            // "debug APKs do not connect".
+            //
+            // Without the key the build still works: it falls back to the default debug key and
+            // says so, rather than failing on a machine that only wants to compile.
+            val releaseKey = file("../nijatva-release.keystore")
+            val releaseKeyPassword = System.getenv("KEYSTORE_PASSWORD")
+            if (releaseKey.exists() && !releaseKeyPassword.isNullOrBlank()) {
+                signingConfig = signingConfigs.getByName("release")
+            } else {
+                logger.lifecycle(
+                    "nijatva: debug is signed with the default key. Cross-app signature " +
+                        "permissions will be refused until nijatva-release.keystore exists at " +
+                        "the repository root and KEYSTORE_PASSWORD is set."
+                )
+            }
         }
     }
 
