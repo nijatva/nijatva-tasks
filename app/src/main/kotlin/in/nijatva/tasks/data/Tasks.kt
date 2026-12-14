@@ -4,6 +4,8 @@ import android.app.AlarmManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import `in`.nijatva.tasks.MainActivity
+import `in`.nijatva.tasks.ReminderReceiver
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.Calendar
@@ -119,7 +121,7 @@ object Tasks {
         val show = PendingIntent.getActivity(
             context,
             task.id.toInt() + 1000,
-            Intent(context, in.nijatva.tasks.MainActivity::class.java),
+            Intent(context, MainActivity::class.java),
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
         manager.setAlarmClock(AlarmManager.AlarmClockInfo(task.dueAt, show), fire)
