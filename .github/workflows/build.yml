@@ -19,7 +19,7 @@ env:
   APP_CLASS: "utility"
   ARTIFACT: "nijatva-tasks-apk"
   # Empty means unpinned: the release job then refuses to publish.
-  PINNED_CERT_SHA256: "57ed0a784d8943025d5f33245b45319c06651310e715da4fd8ad89eee209af56"
+  PINNED_CERT_SHA256: "a57ae4b819c190eecd710c0a37e078e3052198c6ae795ac03057237c9f81a6ce"
 
 jobs:
   # No Android SDK, no JDK, no Gradle. Everything here reads text, and fails in ~30s.
